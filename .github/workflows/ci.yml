@@ -207,14 +207,14 @@ jobs:
 
       # Скачиваем отчеты интеграционных тестов
       - name: Download integration test reports
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: integration-test-reports
           path: target/
 
       # Скачиваем отчеты модульных тестов
       - name: Download unit test reports
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: unit-test-reports
           path: target/surefire-reports/
